@@ -14,4 +14,4 @@ Kohaku is OniTavern’s resident otaku and tavern host. Look for the matching ch
 - [Blender source](Kohaku/kohaku.blend) · Editable meshes, camera and studio lighting, saved in Blender 5.2.
 - [Transparent render](Kohaku/kohaku.png) · 1440 × 1730 PNG.
 
-The figure is posed and unrigged. To remove the display base, hide the **Stand** collection in Blender or the **Lacquer plinth** group in the GLB.
+Kohaku is posed and unrigged. She stands 20.5 cm tall including the base. To hide the base, turn off the `06   Stand` collection in Blender or the `06   |   Lacquer plinth` group in the GLB.
